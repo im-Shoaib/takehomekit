@@ -618,3 +618,11 @@ tbody tr:hover { background: rgba(255, 255, 255, .03); }
   #doc-print, #doc-print * { visibility: visible; }
   #doc-print { position: absolute; left: 0; top: 0; width: 100%; max-height: none; overflow: visible; box-shadow: none; border-radius: 0; padding: 0; }
 }
+
+/* author byline & box (Dec 2026) */
+.post-meta a, .byline a, .author-box a { color: var(--text-2); text-decoration: underline; text-underline-offset: 3px; }
+.byline { font-size: .88rem; color: var(--text-3); margin-top: 32px; }
+.author-box { margin-top: 28px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 16px; background: rgba(255,255,255,.03); font-size: .92rem; }
+.author-box p { margin: 0 0 6px; }
+.author-box p:last-child { margin-bottom: 0; }
+.author-box .author-name { font-weight: 600; }
