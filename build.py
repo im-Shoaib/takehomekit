@@ -11,9 +11,16 @@ BRAND = "TakehomeKit"
 EMAIL = "hello@takehomekit.online"        # <-- your contact email
 GA_ID = "G-51743TY2ER"                   # <-- Google Analytics 4 Measurement ID ("" to disable)
 OUT = os.environ.get("SITE_OUT", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "takehome"))
-TODAY = "2026-10-15"
-UPDATED_HUMAN = "October 2026"
-VERSION = "20261111a"
+TODAY = "2026-12-10"
+UPDATED_HUMAN = "December 2026"
+VERSION = "20261210a"
+AUTHOR_NAME = "Shoaib Ahmad"
+AUTHOR_URL = "/about/#author"
+AUTHOR_LD = {"@type": "Person", "name": "Shoaib Ahmad", "url": "https://takehomekit.online/about/#author",
+             "jobTitle": "Web developer and freelancer", "sameAs": ["https://www.fiverr.com/s/P44E56L"]}
+AUTHOR_BOX = ('<aside class="author-box" aria-label="About the author"><p class="author-name">Written by <a href="/about/#author">Shoaib Ahmad</a></p>'
+              '<p>Shoaib is a web developer who has worked with clients worldwide through Fiverr for more than four years and is paid through Payoneer himself. '
+              'He built TakehomeKit and checks every fee and rule against the platforms\' own help pages before it goes into a tool or guide.</p></aside>')
 
 e = html.escape
 CAT_ORDER = [c["id"] for c in CATEGORIES]
@@ -247,7 +254,7 @@ def build_post(p):
     body = f'''<div class="wrap">
 {crumbs(bc_short)}
 <header class="page-hero post-hero hero-in">
-<div class="post-meta"><span class="pill gold">{e(p["cat"])}</span><span>{human_date(p["date"])}</span><span>{read_time(p)} min read</span><span>By the {BRAND} team</span></div>
+<div class="post-meta"><span class="pill gold">{e(p["cat"])}</span><span>{human_date(p["date"])}</span><span>{read_time(p)} min read</span><span>By <a href="{AUTHOR_URL}">{AUTHOR_NAME}</a></span>{('<span>Updated ' + human_date(p["updated"]) + '</span>') if p.get("updated") else ""}</div>
 <h1>{e(p["h1"][0].upper() + p["h1"][1:])}</h1>
 <p class="lede">{p["lede"]}</p>
 </header>
@@ -257,6 +264,7 @@ def build_post(p):
 {p["body"]}
 {faq}
 <p class="disclaimer">Fees, limits and rules change. We check them regularly and date every update, but always confirm the final number with the platform, your provider or an adviser before you rely on it.</p>
+{AUTHOR_BOX}
 </article>
 <aside class="aside"><div class="aside-inner">
 <div class="aside-box toc"><h2>In this guide</h2><ol id="toc"></ol></div>
@@ -268,7 +276,7 @@ def build_post(p):
     schema = [
         {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "description": p["desc"],
          "datePublished": p["date"], "dateModified": p.get("updated", p["date"]), "mainEntityOfPage": url(path),
-         "image": SITE + (p["image"] + "-og.jpg" if p.get("image") else "/assets/img/og.png"), "author": {"@type": "Organization", "name": BRAND, "url": SITE + "/"},
+         "image": SITE + (p["image"] + "-og.jpg" if p.get("image") else "/assets/img/og.png"), "author": AUTHOR_LD,
          "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": SITE + "/assets/img/icon-512.png"}}},
         breadcrumb_ld(bc_short),
     ]
@@ -299,6 +307,7 @@ def build_tool(t):
 <article class="prose reveal">
 {t["content"]}
 {faq_html(t["faq"])}
+<p class="byline">Built and fact-checked by <a href="{AUTHOR_URL}">{AUTHOR_NAME}</a>. Fees last checked {UPDATED_HUMAN} against the platforms' own help pages.</p>
 <p class="disclaimer">{BRAND} is independent and not affiliated with Fiverr, Upwork, Payoneer, Wise or any other company mentioned. Fees, limits and tax rules change; we check them regularly, but always confirm the final number with the platform or an adviser before you rely on it.</p>
 </article>
 <aside class="aside"><div class="aside-inner">
@@ -314,7 +323,7 @@ def build_tool(t):
          "description": t["desc"], "applicationCategory": t.get("appcat", "FinanceApplication"), "operatingSystem": "Any",
          "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True,
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-         "dateModified": TODAY, "publisher": {"@type": "Organization", "name": BRAND, "url": SITE}},
+         "dateModified": TODAY, "author": AUTHOR_LD, "publisher": {"@type": "Organization", "name": BRAND, "url": SITE}},
         breadcrumb_ld(bc), faq_ld(t["faq"]),
     ]
     scripts = []
@@ -328,7 +337,7 @@ def build_home():
     n = len(TOOLS)
     demo = '''<form class="demo" id="calc" autocomplete="off" aria-label="Quick Fiverr payout check" data-nourl="1">
 <input type="hidden" name="tip" value="0"><input type="hidden" name="sfee" value="20">
-<input type="hidden" name="bfee" value="5.5"><input type="hidden" name="small" value="2.5"><input type="hidden" name="thr" value="50">
+<input type="hidden" name="bfee" value="5.5"><input type="hidden" name="small" value="3.5"><input type="hidden" name="thr" value="200">
 <input type="hidden" name="wdc" value="0"><input type="hidden" name="conv" value="2">
 <div id="role-seg" hidden><input type="hidden" name="role" value="seller"><button type="button" data-v="seller">s</button></div>
 <div id="seller-only" hidden></div><div id="wd-custom" hidden></div>
@@ -410,9 +419,9 @@ def build_home():
                 body, schema, scripts=("/assets/js/tools/fiverr.js",))
 
 
-def simple(path, title, desc, h1, inner, noindex=False):
+def simple(path, title, desc, h1, inner, noindex=False, extra_ld=()):
     body = f'<div class="wrap page-simple">{crumbs([("Home", "/"), (h1, path)])}<header class="page-hero hero-in"><h1>{e(h1)}</h1></header><div class="panel prose reveal">{inner}</div></div>'
-    return page(path, title, desc, body, [breadcrumb_ld([("Home", "/"), (h1, path)])], noindex=noindex)
+    return page(path, title, desc, body, [breadcrumb_ld([("Home", "/"), (h1, path)])] + list(extra_ld), noindex=noindex)
 
 
 def write(rel, content):
@@ -430,7 +439,8 @@ def main():
     write("blog/index.html", build_blog_index())
     for p in POSTS:
         write(f'blog/{p["slug"]}/index.html', build_post(p))
-    write("about/index.html", simple("/about/", f"About {BRAND} — Free Tools for Freelancers", f"Who builds {BRAND} and why: honest, private calculators and generators for freelancers.", f"About {BRAND}", ABOUT))
+    write("about/index.html", simple("/about/", f"About {BRAND} — Free Tools for Freelancers", f"Who builds {BRAND} and why: free fee calculators and guides for freelancers, made and checked by web developer Shoaib Ahmad.", f"About {BRAND}", ABOUT,
+                                       extra_ld=[{"@context": "https://schema.org", "@type": "AboutPage", "url": url("/about/"), "mainEntity": dict(AUTHOR_LD, **{"@context": "https://schema.org"})}]))
     write("contact/index.html", simple("/contact/", f"Contact {BRAND}", "Report a wrong fee, suggest a tool or ask a question. We read every message.", "Contact", CONTACT.replace("{EMAIL}", EMAIL)))
     write("privacy-policy/index.html", simple("/privacy-policy/", f"Privacy Policy — {BRAND}", f"How {BRAND} handles data: tools run in your browser and nothing you type is uploaded.", "Privacy policy", PRIVACY.replace("{EMAIL}", EMAIL).replace("{DATE}", UPDATED_HUMAN)))
     write("terms/index.html", simple("/terms/", f"Terms of Use — {BRAND}", f"Terms for using {BRAND}'s free freelancer tools.", "Terms of use", TERMS.replace("{EMAIL}", EMAIL).replace("{DATE}", UPDATED_HUMAN)))

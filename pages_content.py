@@ -2,6 +2,9 @@ ABOUT = '''<p class="lede">TakehomeKit makes free tools for freelancers who want
 <h2>Why we built it</h2>
 <p>Between a client's payment and your bank account sit a platform fee, sometimes a buyer fee, a withdrawal fee and a currency conversion. Each one is small. Together they often take a quarter of the price — and most freelancers only find out when the money lands.</p>
 <p>Every tool here answers one practical question: What do I take home? What should I charge? What's my real hourly rate? How do I invoice this client?</p>
+<h2 id="author">Who's behind TakehomeKit</h2>
+<p>TakehomeKit is built and maintained by <strong>Shoaib Ahmad</strong>, a web developer based in Pakistan who has delivered websites for clients around the world through <a href="https://www.fiverr.com/s/P44E56L" rel="me noopener" target="_blank">Fiverr</a> for more than four years. Like many of the freelancers who use this site, he receives his Fiverr earnings through Payoneer and converts them to rupees — so the questions these tools answer are ones he deals with every month.</p>
+<p>Shoaib writes the guides on the blog and checks every fee, limit and tax rule against the platforms' and authorities' own pages (Fiverr, Upwork, Payoneer, FBR, IRS, HMRC and others) before it goes into a calculator. When a source changes, the tool and its “last checked” date are updated.</p>
 <h2>How we keep the numbers right</h2>
 <ul>
 <li>We check platform fees against the platforms' own help pages and update the tools when they change. Each tool shows the month it was last checked.</li>

@@ -34,10 +34,18 @@ Posts are written ahead of time with a future `date`. The daily GitHub Action
 - [x] Freelancer profile that gets hired — 2026-12-09 — freelancer-profile-that-gets-hired
 - [x] Receiving international payments in Pakistan — 2026-12-12 — receive-international-payments-pakistan
 
-## Ideas for the next batch (start dating from 2026-12-15)
-- [ ] Fiverr Buyer Requests / briefs: how to respond (tools: fiverr-gig-character-counter, upwork-proposal-generator)
-- [ ] Late-paying clients: polite reminders and late fees (tools: invoice-generator, freelance-contract-generator)
-- [ ] Fixed price vs hourly: which to choose (tools: fixed-price-vs-hourly-calculator, hourly-rate-calculator)
+## Scheduled (written 2026-12-10, every 3 days)
+- [x] How to pay on Fiverr from Pakistan (from real Search Console queries) — 2026-12-15 — how-to-pay-on-fiverr-from-pakistan
+- [x] Late-paying clients: reminders and late fees — 2026-12-18 — late-paying-clients-freelancer
+- [x] Fixed price vs hourly — 2026-12-21 — fixed-price-vs-hourly-freelance
+- [x] Fiverr gig images: size, gallery rules, design — 2026-12-24 — fiverr-gig-images-guide
+- [x] Buyer Requests, Briefs and Mira (Fiverr matching) — 2026-12-27 — fiverr-briefs-and-mira
+- [x] Freelancer taxes compared: Pakistan, US, UK — 2026-12-30 — freelancer-taxes-pakistan-us-uk
+
+## Ideas for the next batch (start dating from 2027-01-02)
 - [ ] Profit margin for agencies that outsource work (tools: profit-margin-calculator, project-quote-calculator)
-- [ ] Fiverr gig images: sizes and what converts (tools: fiverr-gig-image-resizer, fiverr-gig-character-counter)
-- [ ] Freelancing taxes for beginners in Pakistan, the US and the UK compared (tools: pakistan-freelancer-tax-calculator, self-employment-tax-calculator, uk-freelancer-tax-calculator)
+- [ ] Payoneer dollar rate vs open market rate in Pakistan (tools: payoneer-to-pkr-calculator, freelancer-currency-converter)
+- [ ] Fiverr clearance period and early payout explained (tools: fiverr-fee-calculator)
+- [ ] Freelancer foreign-currency (FCY) accounts and dollar debit cards in Pakistan (tools: wise-vs-payoneer-vs-bank)
+- [ ] Upwork withdrawal options from Pakistan and their fees (tools: upwork-fee-calculator, payoneer-to-pkr-calculator)
+- [ ] Writing a freelance contract: the clauses that matter (tools: freelance-contract-generator)

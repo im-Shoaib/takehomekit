@@ -18,6 +18,11 @@ The site is always rebuilt from **source** and the output copied to **main**.
   new posts dated **after the last scheduled date** in `TOPICS.md`, not today.
 - Internal `/blog/` links may only point to posts dated **earlier** than the linking post, or the link would 404 until the target publishes.
 
+## Search Console status (2026-12-10)
+- Only ~2 pages indexed; most pages "Discovered/Crawled – currently not indexed"; 0 external links; no manual actions.
+- On-site trust signals added: named author (Shoaib Ahmad) bylines, author box, Person schema, About page section.
+- Biggest remaining lever is off-site: real links/mentions from other sites (needs the owner).
+
 ## Adding a batch of scheduled posts
 1. Follow steps 0–4 below, but give each post a future `date` (one every 3 days after the last scheduled one).
 2. Generate covers for all of them into `/home/claude/site`.

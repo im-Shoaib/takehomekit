@@ -13,7 +13,7 @@ POSTS = []
 
 # ------------------------------------------------------------------ 1
 POSTS.append({
-    "slug": "how-to-withdraw-from-fiverr-in-pakistan", "image": "/assets/img/blog/how-to-withdraw-from-fiverr-in-pakistan", "alt": "Gold coins flowing from a laptop through a glass pipe into a bank building",
+    "slug": "how-to-withdraw-from-fiverr-in-pakistan", "updated": "2026-12-10", "image": "/assets/img/blog/how-to-withdraw-from-fiverr-in-pakistan", "alt": "Gold coins flowing from a laptop through a glass pipe into a bank building",
     "title": "How to Withdraw Money from Fiverr in Pakistan (Payoneer Guide 2026)",
     "h1": "How to withdraw money from Fiverr in Pakistan",
     "desc": "Step-by-step guide to withdrawing Fiverr earnings in Pakistan through Payoneer: clearance period, the $3 withdrawal fee, converting to PKR, the bank PRC and how to keep more of every withdrawal.",
@@ -98,6 +98,7 @@ POSTS.append({
 ''',
     "faq": [
         ("Can I withdraw from Fiverr directly to a Pakistani bank?", "In Pakistan, Fiverr's payouts go through Payoneer. You withdraw from Fiverr to Payoneer, then from Payoneer to your local bank in PKR."),
+        ("What is the minimum withdrawal from Fiverr to Payoneer?", "Fiverr's help centre lists a $10 minimum for withdrawals to a Payoneer account — the route that costs $3 per withdrawal. Earnings stay in your Fiverr balance until they reach the minimum, so small orders are simply withdrawn together later."),
         ("How much does Fiverr charge to withdraw to Payoneer?", "A flat $3 per withdrawal, regardless of the amount. If your withdrawal screen shows a different fee, that's the one that applies to your account."),
         ("How long does Fiverr take to release my money?", "Earnings clear 14 days after an order completes, or 7 days for Top Rated sellers and Fiverr Pro. After that, Payoneer to your bank usually takes one to three business days."),
         ("Do I pay tax on Fiverr income in Pakistan?", "Yes. IT and IT-enabled service exports can be taxed at a reduced final rate on remittances — 0.25% if you're registered with PSEB, or 1% if you're not — provided you file your return."),
@@ -1974,5 +1975,402 @@ POSTS.append({
         ("Can Pakistani freelancers keep income in dollars?", "Yes, partly. SBP rules let freelancers retain the higher of 50% of export proceeds or USD 5,000 per month in a foreign currency account."),
         ("Is Wise available in Pakistan?", "At the time of writing, Wise doesn't offer full accounts to Pakistan residents, though clients can send PKR to Pakistani bank accounts through Wise. Check Wise's website for updates."),
         ("Which purpose code should freelancers use?", "Code 9186 is commonly used for IT and IT-enabled services exports. Confirm with your bank."),
+    ],
+})
+
+# =================================================================== SCHEDULED QUEUE (written 2026-12-10)
+
+# ------------------------------------------------------------------ 2026-12-15
+POSTS.append({
+    "slug": "how-to-pay-on-fiverr-from-pakistan", "image": "/assets/img/blog/how-to-pay-on-fiverr-from-pakistan",
+    "alt": "Glass tiles with a credit card, a shopping cart and a shield icon on a dark gradient background",
+    "title": "How to Pay on Fiverr from Pakistan: Cards, Fees & Using Your Balance",
+    "h1": "How to pay on Fiverr from Pakistan",
+    "desc": "How to pay for a Fiverr order from Pakistan: which cards work, Fiverr's 5.5% + $3.50 buyer fee, bank foreign-transaction charges, the 0.5% card tax and paying with your Fiverr earnings.",
+    "lede": "Hiring on Fiverr from Pakistan is simple once your card is set up — but the checkout total isn't the gig price. Here's what you'll actually pay and the cheapest way to pay it.",
+    "date": "2026-12-15", "cat": "Payments", "icon": "receipt",
+    "tools": ["fiverr-fee-calculator", "freelancer-currency-converter", "payoneer-to-pkr-calculator"],
+    "body": takeaways([
+        "Fiverr accepts most <strong>Visa and Mastercard debit and credit cards</strong>, Apple Pay and Google Pay in the apps where supported, and your <strong>Fiverr Balance</strong>.",
+        "Fiverr adds a <strong>5.5% service fee</strong>, plus <strong>$3.50 on orders under $200</strong>.",
+        "Your Pakistani bank adds a <strong>foreign transaction fee</strong> (often around 4–4.5%) and collects a <strong>0.5% withholding tax</strong> for filers on card payments abroad.",
+        "If you also sell on Fiverr, you can pay with your <strong>earnings</strong> — no card or conversion needed.",
+    ]) + '''
+<h2>Payment methods that work from Pakistan</h2>
+<p>According to Fiverr's help centre, the options you see depend on your device, your country and each payment provider's rules. For buyers in Pakistan the practical choices are:</p>
+<ul>
+<li><strong>Debit or credit card.</strong> Most Visa and Mastercard cards issued by Pakistani banks work, once international online (e-commerce) transactions are enabled. Domestic-only PayPak cards don't work on foreign sites.</li>
+<li><strong>Fiverr Balance.</strong> Money already in your Fiverr account — from refunds or, if you sell on Fiverr, from your earnings — can pay for orders, alone or together with a card.</li>
+<li><strong>Apple Pay or Google Pay</strong> in Fiverr's mobile apps, where those services are supported for your card and country.</li>
+</ul>
+<p>PayPal appears in Fiverr's list of methods, but PayPal doesn't offer accounts to Pakistan residents, so it isn't an option here.</p>
+
+<h2>Step by step: setting up your card</h2>
+<ol>
+<li><strong>Enable international e-commerce</strong> on your card in your bank's app or internet banking (most banks have a toggle for e-commerce and international use).</li>
+<li><strong>Check your limits.</strong> Banks set daily and per-transaction limits for international payments. Raise them if your order is large.</li>
+<li><strong>Keep your phone nearby.</strong> Most Pakistani cards now use 3-D Secure, so you'll confirm the payment with a one-time code.</li>
+<li>On Fiverr, go to <strong>Continue → Confirm &amp; Pay</strong>, choose credit/debit card, enter the card details and place the order.</li>
+</ol>
+
+<h2>What you'll actually pay</h2>
+<p>Three charges sit on top of the gig price:</p>
+<ol>
+<li><strong>Fiverr's service fee:</strong> 5.5% of the order, plus a $3.50 small order fee on orders under $200 (as listed in Fiverr's help centre). Each separate payment — an extra or a tip — carries its own fee.</li>
+<li><strong>Your bank's foreign transaction fee</strong>, set in its schedule of charges. Several large banks list around 4–4.5% for international e-commerce payments; check your own bank's schedule.</li>
+<li><strong>Withholding tax on card payments abroad (section 236Y).</strong> From 1 July 2026 the rate was cut from 5% to <strong>0.5%</strong> for people on the Active Taxpayers List; non-filers pay a higher rate. Filers can adjust this tax against their annual liability.</li>
+</ol>
+<h3>Worked example (illustrative)</h3>
+<p>A $100 gig at an exchange rate of Rs 280, paid with a card whose bank charges 4.5%:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th class="num">Amount</th></tr></thead>
+<tbody>
+<tr><td>Gig price</td><td class="num">$100.00</td></tr>
+<tr><td>Fiverr service fee (5.5%)</td><td class="num">$5.50</td></tr>
+<tr><td>Small order fee (under $200)</td><td class="num">$3.50</td></tr>
+<tr><th>Fiverr checkout total</th><th class="num">$109.00 ≈ Rs 30,520</th></tr>
+<tr><td>Bank foreign transaction fee (4.5%)</td><td class="num">≈ Rs 1,373</td></tr>
+<tr><td>Withholding tax, filer (0.5%)</td><td class="num">≈ Rs 153</td></tr>
+<tr><th>Approximate total</th><th class="num">≈ Rs 32,046</th></tr>
+</tbody></table></div>
+<p>The card network's exchange rate also differs slightly from the mid-market rate. Your bank statement shows the final rupee figure.</p>
+''' + cta("fiverr-fee-calculator", "See the Fiverr checkout total", "Switch to Buyer to see the service fee and small order fee on any price.", "Open Fiverr calculator") + '''
+<h2>The cheapest way: pay with your Fiverr earnings</h2>
+<p>If you sell on Fiverr too, your cleared earnings can pay for orders directly. There's no bank fee, no conversion and no card tax, because the money never leaves Fiverr. Fiverr lets you combine your balance with a card if the balance doesn't cover the whole order.</p>
+
+<h2>Dollar cards for freelancers</h2>
+<p>Some banks now issue <strong>foreign-currency (USD) debit cards</strong> linked to a freelancer or exporter's foreign currency account. Paying in dollars from a dollar account avoids converting rupees back into dollars. Ask your bank whether it offers one and what it charges.</p>
+''' + cta("freelancer-currency-converter", "Convert the checkout total", "See any dollar amount in rupees at today's mid-market rate.", "Open currency converter") + '''
+<h2>If your payment is declined</h2>
+<ul>
+<li>Check that <strong>international e-commerce</strong> is switched on and the limit is high enough.</li>
+<li>Make sure the card is Visa or Mastercard, not domestic-only.</li>
+<li>Try the Fiverr website instead of the app, or vice versa.</li>
+<li>Call your bank — many declines are the bank's fraud checks, not Fiverr.</li>
+</ul>
+<p>Selling on Fiverr as well? Our guide to <a href="/blog/how-to-withdraw-from-fiverr-in-pakistan/">withdrawing from Fiverr in Pakistan</a> covers the other direction.</p>
+<p class="hint">Fees from Fiverr's help centre, bank schedules of charges and the Finance Act 2026 as reported at the time of writing. General information, not financial advice — check your bank's current schedule of charges.</p>
+''',
+    "faq": [
+        ("Can I pay on Fiverr with a Pakistani debit card?", "Yes, most Visa and Mastercard debit cards from Pakistani banks work once international e-commerce is enabled in your bank's app. Domestic-only PayPak cards don't work on foreign sites."),
+        ("How much does Fiverr charge buyers?", "A 5.5% service fee on each payment, plus a $3.50 small order fee on orders under $200, according to Fiverr's help centre."),
+        ("What tax is charged on card payments to Fiverr from Pakistan?", "Banks collect withholding tax on card payments abroad. From 1 July 2026 the rate for filers is 0.5%; non-filers pay a higher rate."),
+        ("Can I pay for a Fiverr order with my Fiverr earnings?", "Yes. Cleared earnings in your Fiverr balance can pay for orders, alone or combined with a card."),
+    ],
+})
+
+# ------------------------------------------------------------------ 2026-12-18
+POSTS.append({
+    "slug": "late-paying-clients-freelancer", "image": "/assets/img/blog/late-paying-clients-freelancer",
+    "alt": "Glass tiles with an alarm clock, an envelope and a receipt icon on a dark gradient background",
+    "title": "Late-Paying Clients: Reminder Emails and How to Get Paid",
+    "h1": "Late-paying clients: how to get paid without the awkwardness",
+    "desc": "How freelancers can prevent late payments and handle overdue invoices: clear terms, deposits, a polite reminder sequence with email templates, late fees and when to pause work.",
+    "lede": "Most late payments aren't bad faith — they're forgotten invoices. A clear system gets you paid faster and keeps the relationship intact.",
+    "date": "2026-12-18", "cat": "Money", "icon": "clock",
+    "tools": ["invoice-generator", "freelance-contract-generator", "quotation-generator"],
+    "body": takeaways([
+        "Prevention beats chasing: <strong>written terms, a deposit and a clear due date</strong>.",
+        "Use a <strong>reminder sequence</strong>: friendly nudge, firm reminder, final notice.",
+        "A <strong>late fee</strong> only works if it was agreed in writing before the work started.",
+        "On Fiverr and Upwork, the platform holds the payment — these steps are for <strong>direct clients</strong>.",
+    ]) + '''
+<h2>Why clients pay late</h2>
+<ul>
+<li>The invoice went to the wrong person or got buried.</li>
+<li>The client's finance team pays on a fixed cycle.</li>
+<li>Something in the work is unresolved and nobody said so.</li>
+<li>Cash-flow trouble on their side — the rarest, but the one to watch.</li>
+</ul>
+<p>The first three are fixed with clearer invoices and a polite follow-up.</p>
+
+<h2>Prevent it before you start</h2>
+<ol>
+<li><strong>Agree payment terms in writing</strong> — due date (7 or 14 days is common), method and currency.</li>
+<li><strong>Take a deposit</strong> — 30–50% upfront for new clients or large projects.</li>
+<li><strong>Use milestones</strong> on longer work, so you're never owed for months of effort.</li>
+<li><strong>Include a late-payment clause</strong> if you intend to charge a fee.</li>
+</ol>
+''' + cta("freelance-contract-generator", "Put the payment terms in writing", "A plain-language agreement with deposit, due dates and late-payment terms.", "Open contract generator") + '''
+<h2>Send invoices that get paid</h2>
+<ul>
+<li>Send it the day the work is approved, to the person who pays — ask who that is.</li>
+<li>Show the <strong>due date</strong>, not just “net 14”.</li>
+<li>List payment details clearly (bank, Payoneer or another method) so paying takes one step.</li>
+<li>Number every invoice; it makes follow-ups precise. Our <a href="/blog/how-to-invoice-clients-as-a-freelancer/">invoicing guide</a> covers the rest.</li>
+</ul>
+''' + cta("invoice-generator", "Create a clear invoice", "Due date, payment details and invoice number — ready as a PDF.", "Open invoice generator") + '''
+<h2>A reminder sequence that works</h2>
+<h3>1. Friendly nudge — 1–3 days after the due date</h3>
+<pre class="gen-out" style="margin-bottom:1.3em">Hi [name], a quick reminder that invoice #[number] for [project] ([amount]) was due on [date]. I've attached it again for convenience. Let me know if you need anything else from me to process it. Thanks!</pre>
+<h3>2. Firm reminder — about 7 days overdue</h3>
+<pre class="gen-out" style="margin-bottom:1.3em">Hi [name], invoice #[number] ([amount]) is now a week overdue. Could you confirm when payment will be made? If there's an issue with the invoice or the work, please tell me so we can sort it out.</pre>
+<h3>3. Final notice — about 14–30 days overdue</h3>
+<pre class="gen-out" style="margin-bottom:1.3em">Hi [name], invoice #[number] ([amount]) remains unpaid [X] days after the due date. As per our agreement, [a late fee of X / work on the next phase] will [apply / be paused] from [date]. Please arrange payment by [date] or contact me to agree a plan.</pre>
+<ul>
+<li><strong>Stay polite and factual.</strong> No guilt, no sarcasm.</li>
+<li><strong>Switch channels</strong> if email gets no reply — a short message or call often works.</li>
+<li><strong>Offer a plan</strong> for genuine cash-flow problems: split payments with dates.</li>
+</ul>
+
+<h2>Late fees and pausing work</h2>
+<p>A late fee is enforceable only if the client agreed to it before the work began. Many freelancers prefer a simpler lever: <strong>pausing further work</strong> until overdue invoices are paid. For ongoing clients, make this part of your standard terms.</p>
+
+<h2>When it's time to stop chasing</h2>
+<p>If a client stops replying after a final notice, decide how much more time the amount is worth. Options include a formal demand letter, local small-claims procedures where the client is based, or writing it off and tightening your terms (bigger deposits, smaller milestones) next time.</p>
+
+<h2>On Fiverr and Upwork</h2>
+<p>Marketplace clients pay upfront: Fiverr charges the buyer when the order is placed, and Upwork funds fixed-price milestones before work starts. If a marketplace client asks you to take payment outside the platform, that's against the platforms' terms — and removes the protection that makes late payment a non-issue there.</p>
+''' + cta("quotation-generator", "Start the next project right", "A quote with deposit and payment terms built in.", "Open quotation generator") + '''
+<p class="hint">General information, not legal advice. Late-payment rules and remedies differ by country.</p>
+''',
+    "faq": [
+        ("How soon should I follow up on an unpaid invoice?", "Send a friendly reminder 1–3 days after the due date, a firmer one about a week later, and a final notice at 14–30 days."),
+        ("Can I charge a late fee as a freelancer?", "Only if the client agreed to it in writing before the work started, for example in your contract or quote terms."),
+        ("How do I avoid late payments?", "Agree payment terms in writing, take a 30–50% deposit from new clients, use milestones for long projects and send invoices with a clear due date."),
+    ],
+})
+
+# ------------------------------------------------------------------ 2026-12-21
+POSTS.append({
+    "slug": "fixed-price-vs-hourly-freelance", "image": "/assets/img/blog/fixed-price-vs-hourly-freelance",
+    "alt": "Glass tiles with a scale, a clock and a tag icon on a dark gradient background",
+    "title": "Fixed Price vs Hourly: Which Should Freelancers Choose?",
+    "h1": "Fixed price vs hourly: which should you choose?",
+    "desc": "Fixed price or hourly? How each billing model affects your earnings and risk, a break-even example, when to use each one, and how hybrid pricing works on Fiverr and Upwork.",
+    "lede": "The same project can pay very differently depending on how you bill it. Here's how to choose — with the numbers to back it up.",
+    "date": "2026-12-21", "cat": "Pricing", "icon": "scale",
+    "tools": ["fixed-price-vs-hourly-calculator", "hourly-rate-calculator", "project-quote-calculator", "upwork-fee-calculator"],
+    "body": takeaways([
+        "<strong>Hourly</strong> moves the risk of overruns to the client; <strong>fixed price</strong> moves it to you — and rewards you for working fast.",
+        "Know your <strong>break-even hours</strong>: the point where a fixed price stops beating your hourly rate.",
+        "Use fixed price for <strong>well-defined deliverables</strong>, hourly for <strong>open-ended or ongoing</strong> work.",
+        "Platform fees apply either way — compare on <strong>take-home</strong>, not headline price.",
+    ]) + '''
+<h2>How each model shifts risk</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Fixed price</th><th>Hourly</th></tr></thead>
+<tbody>
+<tr><td>Client knows the cost upfront</td><td>Yes</td><td>Estimate only</td></tr>
+<tr><td>Who absorbs overruns</td><td>You</td><td>The client</td></tr>
+<tr><td>Reward for working faster</td><td>Higher effective rate</td><td>Lower invoice</td></tr>
+<tr><td>Needs clear scope</td><td>Essential</td><td>Helpful</td></tr>
+<tr><td>Admin</td><td>Low</td><td>Time tracking</td></tr>
+</tbody></table></div>
+
+<h2>The break-even point</h2>
+<p class="formula">Break-even hours = fixed price ÷ your hourly rate</p>
+<p><strong>Example:</strong> a client offers $600 fixed for a landing page. Your rate is $25/hour, so break-even is 24 hours. Finish in 18 hours and your effective rate is $33.33/hour. Take 30 hours and it drops to $20/hour.</p>
+<p>The question isn't “is $600 fair?” but “how confident am I that this takes fewer than 24 hours?”</p>
+''' + cta("fixed-price-vs-hourly-calculator", "Find your break-even", "Compare a fixed price with your hourly rate, including fees and overruns.", "Compare now") + '''
+<h2>When fixed price is better</h2>
+<ul>
+<li>The deliverable is <strong>clearly defined</strong>: five pages, one logo with two revision rounds.</li>
+<li>You've done similar work before and <strong>estimate accurately</strong>.</li>
+<li>You work fast — fixed price lets you keep the benefit.</li>
+<li>The client wants a <strong>firm budget</strong> (most small businesses do).</li>
+</ul>
+<p>Protect yourself with a written scope and a rate for extras — see <a href="/blog/scope-creep-freelancers/">stopping scope creep</a>.</p>
+
+<h2>When hourly is better</h2>
+<ul>
+<li>The scope is <strong>unclear or likely to change</strong>: ongoing maintenance, debugging, consulting.</li>
+<li>The client controls the pace (slow feedback, frequent changes).</li>
+<li>Long-term part-time arrangements.</li>
+</ul>
+
+<h2>Hybrid options</h2>
+<ul>
+<li><strong>Fixed price per milestone</strong> — split a big project into priced stages.</li>
+<li><strong>Fixed price plus hourly extras</strong> — the defined scope is fixed; anything outside it is billed hourly.</li>
+<li><strong>Retainer</strong> — a monthly fee for a set number of hours.</li>
+</ul>
+
+<h2>On Fiverr and Upwork</h2>
+<p><strong>Fiverr</strong> is built around fixed-price gig packages and custom offers; its 20% seller fee applies to the full order. <strong>Upwork</strong> supports both fixed-price contracts with milestones and hourly contracts with time tracking; its freelancer service fee (0–15%, shown before you accept) applies to either. Either way, price for what you take home.</p>
+''' + cta("upwork-fee-calculator", "Check an Upwork contract", "Fixed or hourly, see what you keep after the service fee.", "Open Upwork calculator") + '''
+<h2>A simple rule</h2>
+<p>If you can write the deliverables in a short list and you've done it before, quote fixed. If you can't, bill hourly — or quote fixed for a first, well-defined stage and decide the rest later.</p>
+''' + cta("project-quote-calculator", "Build a fixed quote", "Tasks, hours, buffer and fees in one place.", "Open quote calculator"),
+    "faq": [
+        ("Is fixed price or hourly better for freelancers?", "Fixed price suits well-defined work you can estimate accurately; hourly suits open-ended or changing work. Many freelancers combine them."),
+        ("How do I calculate break-even hours?", "Divide the fixed price by your hourly rate. If the job will take fewer hours than that, the fixed price pays more."),
+        ("Can I switch from fixed price to hourly mid-project?", "Only by agreement with the client. A common approach is to finish the fixed scope and bill any new work hourly."),
+    ],
+})
+
+# ------------------------------------------------------------------ 2026-12-24
+POSTS.append({
+    "slug": "fiverr-gig-images-guide", "image": "/assets/img/blog/fiverr-gig-images-guide",
+    "alt": "Glass tiles with an image frame, a crop tool and a sparkle icon on a dark gradient background",
+    "title": "Fiverr Gig Images: Size, Gallery Rules and What Gets Clicks",
+    "h1": "Fiverr gig images: size, gallery rules and what gets clicks",
+    "desc": "Fiverr gig image size (1280 × 769 px), gallery limits for images, video and PDFs, Fiverr's image rules, and practical design tips that help your gig thumbnail get clicked.",
+    "lede": "Buyers see your gig image before your title, price or reviews. Get the size right, follow Fiverr's rules, and design for a tiny thumbnail on a phone screen.",
+    "date": "2026-12-24", "cat": "Fiverr", "icon": "image",
+    "tools": ["fiverr-gig-image-resizer", "fiverr-gig-character-counter", "fiverr-fee-calculator"],
+    "body": takeaways([
+        "Recommended size is <strong>1280 × 769 px</strong> (minimum 712 × 430 px) — about a 5:3 shape.",
+        "Each gig gallery holds up to <strong>three images, one video and two PDFs</strong>.",
+        "Use <strong>your own work or images you have rights to</strong>; no copyrighted or found images.",
+        "Design for a <strong>small mobile thumbnail</strong>: one clear subject, a few large words, nothing near the edges.",
+    ]) + '''
+<h2>Gig image size</h2>
+<p>Fiverr's help centre recommends gig images of <strong>1280 × 769 pixels at 72 DPI</strong>, with a minimum of 712 × 430 px; Fiverr's Pro guidance lists a maximum of 4000 × 2416 px. All three share roughly the same 5:3 shape, so an image made at any of them displays without stretching.</p>
+''' + cta("fiverr-gig-image-resizer", "Resize to 1280 × 769", "Crop and resize any image to Fiverr's recommended size in your browser.", "Open image resizer") + '''
+<h2>What the gallery can hold</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Limit</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Images</td><td>Up to 3 (at least 1 to publish)</td><td>JPG or PNG work best</td></tr>
+<tr><td>Video</td><td>1, up to 75 seconds</td><td>MP4 or AVI; required in Video &amp; Animation. The video thumbnail shows before your images.</td></tr>
+<tr><td>PDFs</td><td>Up to 2</td><td>Only the first pages are shown — put your best work first</td></tr>
+</tbody></table></div>
+<p>Limits as listed in Fiverr's help centre at the time of writing; check the gig editor for current rules.</p>
+
+<h2>Fiverr's image rules</h2>
+<ul>
+<li><strong>Use images you own</strong> or have permission to use. Images copied from the internet can get your gig rejected.</li>
+<li><strong>Sharp, high-resolution images only</strong> — no blurry, stretched or squished graphics.</li>
+<li><strong>Don't add Fiverr badges, levels or ratings</strong> yourself; Fiverr displays those.</li>
+<li>Keep images relevant to the service you're selling.</li>
+</ul>
+
+<h2>Design tips that get clicks</h2>
+<h3>Show the result</h3>
+<p>A finished website on a laptop mockup, a logo on a business card, a before-and-after edit. Buyers want to picture what they'll get.</p>
+<h3>Design for a thumbnail</h3>
+<ul>
+<li>Use <strong>three to five large words</strong> at most — they must be readable on a phone.</li>
+<li>Keep text and faces <strong>away from the edges</strong>; search cards may trim the image slightly.</li>
+<li>Use <strong>high contrast</strong>: light text on dark, or dark on light.</li>
+</ul>
+<h3>Stand out from the search page</h3>
+<p>Search your own gig's main keyword and look at the results. If every thumbnail is blue with white text, a different colour scheme helps yours get noticed.</p>
+<h3>Use all three slots</h3>
+<p>The first image wins the click; the second and third help the buyer decide. Use them for extra samples, your process, or what each package includes.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Square or tall images that get cropped awkwardly.</li>
+<li>Small images enlarged until they look soft.</li>
+<li>Too much text — a thumbnail isn't a flyer.</li>
+<li>The same image on every gig, so buyers can't tell them apart.</li>
+</ul>
+<p>Images bring the click; your title and description close the sale. Our <a href="/blog/fiverr-gig-seo-guide/">gig SEO guide</a> covers the text, and <a href="/blog/fiverr-gig-packages-guide/">gig packages</a> covers pricing.</p>
+''' + cta("fiverr-gig-character-counter", "Polish the gig text", "Check your title and description against Fiverr's limits.", "Open gig counter"),
+    "faq": [
+        ("What size should a Fiverr gig image be?", "Fiverr recommends 1280 × 769 pixels at 72 DPI. The minimum is 712 × 430 pixels."),
+        ("How many images can I add to a Fiverr gig?", "Up to three images, plus one video of up to 75 seconds and up to two PDFs."),
+        ("Can I use images from Google on my Fiverr gig?", "No. Use your own work or images you have permission to use; copyrighted images can get your gig rejected."),
+        ("Why does my Fiverr gig image look blurry?", "Usually because the original was smaller than 1280 × 769 and was enlarged, or it was saved with heavy compression. Start from a larger image and export at the recommended size."),
+    ],
+})
+
+# ------------------------------------------------------------------ 2026-12-27
+POSTS.append({
+    "slug": "fiverr-briefs-and-mira", "image": "/assets/img/blog/fiverr-briefs-and-mira",
+    "alt": "Glass tiles with a bot, a magnifying glass and a briefcase icon on a dark gradient background",
+    "title": "Fiverr Buyer Requests, Briefs and Mira: How Clients Find You Now",
+    "h1": "Buyer Requests, Briefs and Mira: how Fiverr clients find you now",
+    "desc": "What happened to Fiverr Buyer Requests and Briefs, how Fiverr's AI headhunter Mira matches clients with freelancers, and what sellers can do to get matched more often.",
+    "lede": "If you're still looking for the Buyer Requests tab, it's gone — and so is the Briefs feature that replaced it. Here's how Fiverr matches clients with sellers today.",
+    "date": "2026-12-27", "cat": "Fiverr", "icon": "target",
+    "tools": ["fiverr-gig-character-counter", "fiverr-profile-bio-generator", "upwork-proposal-generator"],
+    "body": takeaways([
+        "<strong>Buyer Requests</strong> were replaced by <strong>Briefs</strong>, and Fiverr's help centre now says <strong>Mira</strong>, its AI headhunter, has fully replaced Briefs.",
+        "With Mira, clients describe what they need, Mira writes a job description and finds freelancers who fit.",
+        "Mira is <strong>rolling out gradually</strong>, so not every account sees it yet.",
+        "Getting matched depends on a <strong>clear, specific gig and profile</strong> and a strong order record.",
+    ]) + '''
+<h2>From Buyer Requests to Briefs to Mira</h2>
+<ul>
+<li><strong>Buyer Requests</strong> let sellers browse posted jobs and send offers. Many sellers relied on them for first orders.</li>
+<li><strong>Briefs</strong> replaced them: clients submitted a project, and Fiverr sent it to a small number of matching sellers, who replied with an offer. Fiverr said it focused on services with a success score of 7 or higher.</li>
+<li><strong>Mira</strong> is the current system. Fiverr's help centre describes it as an AI headhunter: clients describe what they need, Mira builds a job description and finds talent that fits. You can still see your previous briefs under <em>Your Briefs</em> in the avatar menu.</li>
+</ul>
+
+<h2>How Mira works (what Fiverr says)</h2>
+<ul>
+<li>The client chats with Mira about their project, and Mira turns it into a job description.</li>
+<li>Mira finds and shortlists freelancers who fit, so the client spends less time searching.</li>
+<li>For smaller budgets — <strong>under $250</strong>, per Fiverr's help centre — Mira doesn't send the job description to freelancers; the client gets a filtered list of talent instead.</li>
+<li>Mira runs on desktop and mobile web, and is <strong>rolling out gradually</strong>.</li>
+</ul>
+<p>Fiverr hasn't published exactly how Mira chooses freelancers, so treat any “secret formula” you see online with caution.</p>
+
+<h2>How to get matched more often</h2>
+<h3>Make your gigs specific</h3>
+<p>Matching systems — human or AI — work best when a gig clearly states <strong>what you deliver, for whom, and in what format</strong>. “WordPress website for restaurants with online menu and booking” is easier to match than “I will do any website work”.</p>
+''' + cta("fiverr-gig-character-counter", "Sharpen your gig text", "Check title, description and tags against Fiverr's limits.", "Open gig counter") + '''
+<h3>Complete your profile</h3>
+<p>A clear headline, a client-focused bio, skills and portfolio samples give Fiverr more to match on. See <a href="/blog/freelancer-profile-that-gets-hired/">writing a profile that gets hired</a>.</p>
+''' + cta("fiverr-profile-bio-generator", "Draft a stronger bio", "A client-focused profile description in a few steps.", "Open bio generator") + '''
+<h3>Protect your order record</h3>
+<p>Briefs leaned on success score, and it's reasonable to expect any matching system to favour sellers with smooth orders, good reviews and quick responses. Our <a href="/blog/fiverr-seller-levels-explained/">seller levels guide</a> covers what those metrics are.</p>
+<h3>Respond like a professional when you're contacted</h3>
+<p>When a client reaches out through Mira or directly, reply quickly with a short, specific answer: restate their goal, propose the deliverable and timeline, and include one relevant sample. Generic “Hi, I can do this” replies lose to specific ones.</p>
+''' + cta("upwork-proposal-generator", "Write a specific reply", "A short, tailored response that mirrors the client's brief.", "Open proposal generator") + '''
+<h2>Don't rely on one channel</h2>
+<p>Matching features change. Your gigs in search results, repeat clients and direct referrals are steadier sources of work — see <a href="/blog/how-to-get-repeat-clients/">turning one-off clients into repeat clients</a>.</p>
+<p class="hint">Based on Fiverr help centre articles on Briefs and Mira at the time of writing. Fiverr updates these features often; check the help centre for the latest.</p>
+''',
+    "faq": [
+        ("Where did Fiverr Buyer Requests go?", "Fiverr replaced Buyer Requests with Briefs, and its help centre now says Mira, Fiverr's AI headhunter, has fully replaced Briefs."),
+        ("What is Fiverr Mira?", "Fiverr's AI headhunter. Clients describe what they need, Mira builds a job description and finds freelancers who fit."),
+        ("Why can't I see Mira on my account?", "Fiverr says Mira is rolling out gradually, so not all users have access yet."),
+        ("How do I get more clients through Fiverr's matching?", "Make your gigs specific, complete your profile with samples, keep your order record strong and reply to clients quickly and specifically."),
+    ],
+})
+
+# ------------------------------------------------------------------ 2026-12-30
+POSTS.append({
+    "slug": "freelancer-taxes-pakistan-us-uk", "image": "/assets/img/blog/freelancer-taxes-pakistan-us-uk",
+    "alt": "Glass tiles with a globe, a landmark building and a calculator icon on a dark gradient background",
+    "title": "Freelancer Taxes Compared: Pakistan, the US and the UK",
+    "h1": "Freelancer taxes compared: Pakistan, the US and the UK",
+    "desc": "A beginner's comparison of freelancer taxes in Pakistan (0.25% or 1% final tax on remittances), the US (self-employment and quarterly taxes) and the UK (Self Assessment and National Insurance).",
+    "lede": "Where you live decides how your freelance income is taxed — and the difference is huge. Here's a side-by-side overview, with links to the detailed guides.",
+    "date": "2026-12-30", "cat": "Tax", "icon": "globe",
+    "tools": ["pakistan-freelancer-tax-calculator", "self-employment-tax-calculator", "uk-freelancer-tax-calculator"],
+    "body": takeaways([
+        "Tax depends on <strong>where you live</strong>, not where your clients or the platform are.",
+        "<strong>Pakistan:</strong> IT and IT-enabled service exports can be taxed at a <strong>final 0.25%</strong> (PSEB registered) or <strong>1%</strong> on remittances, if conditions are met.",
+        "<strong>US:</strong> income tax plus <strong>15.3% self-employment tax</strong>, paid in quarterly estimates.",
+        "<strong>UK:</strong> income tax plus <strong>Class 4 National Insurance</strong> through <strong>Self Assessment</strong>.",
+    ]) + '''
+<h2>The comparison at a glance</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Pakistan</th><th>United States</th><th>United Kingdom</th></tr></thead>
+<tbody>
+<tr><td>Main tax on freelance income</td><td>Final tax on export remittances (s.154A)</td><td>Federal income tax + self-employment tax</td><td>Income tax + Class 4 National Insurance</td></tr>
+<tr><td>Rate</td><td>0.25% (PSEB) or 1% of remittances</td><td>Income tax brackets + 15.3% SE tax on 92.35% of net earnings</td><td>Income tax bands + Class 4 NI</td></tr>
+<tr><td>Expenses deductible?</td><td>No — tax is on the remittance</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>How it's paid</td><td>Usually deducted by your bank</td><td>Quarterly estimates</td><td>31 January (and payments on account)</td></tr>
+<tr><td>Return to file</td><td>Annual return via FBR IRIS</td><td>Form 1040 with Schedule C and SE</td><td>Self Assessment tax return</td></tr>
+</tbody></table></div>
+
+<h2>Pakistan</h2>
+<p>Income from exporting computer software, IT and IT-enabled services — which covers most online freelancing — can fall under a <strong>final tax regime</strong> on the foreign remittance. For tax year 2026-27 the rate is <strong>0.25%</strong> if you're registered with PSEB and <strong>1%</strong> if not, usually deducted by your bank. To keep this treatment, bring the money in through banking channels, keep your bank's <a href="/blog/prc-proceeds-realisation-certificate-pakistan/">Proceeds Realisation Certificate</a>, and file your return to stay on the Active Taxpayers List. Details: <a href="/blog/pseb-registration-freelancers-tax-pakistan/">PSEB registration</a> and <a href="/blog/file-income-tax-return-freelancer-pakistan/">filing your return</a>.</p>
+''' + cta("pakistan-freelancer-tax-calculator", "Estimate your Pakistan tax", "0.25% with PSEB registration vs 1% without, on your yearly remittances.", "Open Pakistan tax calculator") + '''
+<h2>United States</h2>
+<p>US freelancers are self-employed. On net profit (income minus business expenses) you pay <strong>self-employment tax</strong> — 15.3% on 92.35% of net earnings, with the Social Security part capped at the annual wage base — plus <strong>federal income tax</strong>, and state tax where it applies. Because nothing is withheld, the IRS expects <strong>quarterly estimated payments</strong> if you'll owe $1,000 or more. See <a href="/blog/quarterly-estimated-taxes-freelancers/">quarterly estimated taxes</a>.</p>
+''' + cta("self-employment-tax-calculator", "Estimate your US tax", "Self-employment tax plus federal income tax on your profit.", "Open SE tax calculator") + '''
+<h2>United Kingdom</h2>
+<p>UK sole traders report profit through <strong>Self Assessment</strong> and pay <strong>income tax</strong> plus <strong>Class 4 National Insurance</strong>. The online return and payment are due on 31 January after the tax year ends (5 April), with <strong>payments on account</strong> if your bill is over £1,000. <strong>Making Tax Digital</strong> for Income Tax adds quarterly updates from April 2026 for higher earners. See <a href="/blog/uk-self-assessment-freelancers/">UK Self Assessment</a>.</p>
+''' + cta("uk-freelancer-tax-calculator", "Estimate your UK tax", "Income tax and Class 4 NI on your self-employed profit.", "Open UK tax calculator") + '''
+<h2>What every freelancer should do</h2>
+<ul>
+<li><strong>Keep records</strong>: invoices, platform statements, withdrawal and bank records.</li>
+<li><strong>Set aside tax from every payment</strong> — far more in the US and UK than in Pakistan.</li>
+<li><strong>Price with tax in mind</strong>; your rate must cover it. See <a href="/blog/how-to-price-freelance-services/">pricing your services</a>.</li>
+<li><strong>Get local advice</strong> if your situation is unusual: you moved country, have a company, or earn from several sources.</li>
+</ul>
+<p class="hint">General information as of December 2026, not tax advice. Rates and rules change with each budget; confirm with FBR, the IRS, HMRC or a qualified adviser.</p>
+''',
+    "faq": [
+        ("Do I pay tax where Fiverr or my client is based?", "Generally no — your income is taxed where you live. Platforms and clients abroad don't usually withhold your income tax."),
+        ("How much tax do freelancers pay in Pakistan?", "IT and IT-enabled service exports can be taxed at a final 0.25% of remittances with PSEB registration, or 1% without, if the conditions such as filing your return are met."),
+        ("Why is freelancer tax so much higher in the US and UK?", "US and UK freelancers pay normal income tax on profit plus self-employment tax or National Insurance, while Pakistan offers a low final-tax regime on IT export remittances."),
     ],
 })

@@ -82,13 +82,13 @@ TOOLS.append({
 </div>
 <details class="more"><summary>Fee settings</summary>
 <div class="row">''' + pct_field("sfee", "sfee", "Seller fee", 20) + pct_field("bfee", "bfee", "Buyer service fee", 5.5) + '''</div>
-<div class="row">''' + money_field("small", "small", "Small order fee", 2.5) + money_field("thr", "thr", "Charged on orders under", 50) + '''</div>
+<div class="row">''' + money_field("small", "small", "Small order fee", 3.5) + money_field("thr", "thr", "Charged on orders under", 200) + '''</div>
 ''' + pct_field("conv", "conv", "Currency conversion spread", 2, "Payoneer converts at up to about 2% below the mid-market rate. Banks are often higher.") + '''
 </details>
 </form>''' + OUT_SLIP,
     "content": '''<h2>How Fiverr fees work in 2026</h2>
 <p>Fiverr charges both sides of every order. As a <strong>seller</strong>, you pay a flat <strong>20% service fee</strong> on the full order value — the gig price, any gig extras and tips. There is no lower rate for higher seller levels or bigger orders, so a $1,000 order costs you $200 in fees just like ten $100 orders do.</p>
-<p>As a <strong>buyer</strong>, you pay a <strong>5.5% service fee</strong> on top of the gig price, plus a small order fee of $2.50 on orders under $50. Fiverr has adjusted the buyer fee several times, so the fee settings above are editable if your checkout shows something different.</p>
+<p>As a <strong>buyer</strong>, you pay a <strong>5.5% service fee</strong> on top of the gig price, plus a small order fee of <strong>$3.50 on orders under $200</strong>, according to Fiverr's help centre (checked December 2026). Each separate payment — an extra or a tip added later — carries its own service fee. Fiverr has adjusted the buyer fee several times, so the fee settings above are editable if your checkout shows something different.</p>
 <p>After an order is completed, your earnings stay pending for 14 days (7 days for Top Rated sellers and Fiverr Pro). Then you withdraw. In Pakistan and many other countries Fiverr pays out only through <strong>Payoneer</strong> — even the “bank transfer” option runs through Payoneer — and charges a flat <strong>$3 per withdrawal</strong>. Payoneer then converts your dollars to local currency at a rate up to about 2% below mid-market.</p>
 <p>The withdrawal fee is charged <strong>once per withdrawal, not per order</strong>. Ten $100 orders add $800 to your balance; withdraw all of it at once and you pay $3 in total, not $30. That's why the calculator shows what each order earns, and lists the withdrawal fee separately.</p>
 
@@ -96,17 +96,17 @@ TOOLS.append({
 <p class="formula">Earnings per order = (order price + tip) × (1 − 20%)</p>
 <p class="formula">Money withdrawn = total balance withdrawn − one withdrawal fee</p>
 <p>And for buyers:</p>
-<p class="formula">Checkout total = gig price × 1.055 + $2.50 (if under $50)</p>
+<p class="formula">Checkout total = gig price × 1.055 + $3.50 (if under $200)</p>
 
 <h2>Fiverr fees at common prices</h2>
 <div class="table-wrap"><table>
 <thead><tr><th class="num">Gig price</th><th class="num">Fiverr fee (20%)</th><th class="num">Seller earns</th><th class="num">Buyer pays</th></tr></thead>
 <tbody>
-<tr><td class="num">$5</td><td class="num">$1.00</td><td class="num">$4.00</td><td class="num">$7.78</td></tr>
-<tr><td class="num">$10</td><td class="num">$2.00</td><td class="num">$8.00</td><td class="num">$13.05</td></tr>
-<tr><td class="num">$25</td><td class="num">$5.00</td><td class="num">$20.00</td><td class="num">$28.88</td></tr>
-<tr><td class="num">$50</td><td class="num">$10.00</td><td class="num">$40.00</td><td class="num">$52.75</td></tr>
-<tr><td class="num">$100</td><td class="num">$20.00</td><td class="num">$80.00</td><td class="num">$105.50</td></tr>
+<tr><td class="num">$5</td><td class="num">$1.00</td><td class="num">$4.00</td><td class="num">$8.78</td></tr>
+<tr><td class="num">$10</td><td class="num">$2.00</td><td class="num">$8.00</td><td class="num">$14.05</td></tr>
+<tr><td class="num">$25</td><td class="num">$5.00</td><td class="num">$20.00</td><td class="num">$29.88</td></tr>
+<tr><td class="num">$50</td><td class="num">$10.00</td><td class="num">$40.00</td><td class="num">$56.25</td></tr>
+<tr><td class="num">$100</td><td class="num">$20.00</td><td class="num">$80.00</td><td class="num">$109.00</td></tr>
 <tr><td class="num">$250</td><td class="num">$50.00</td><td class="num">$200.00</td><td class="num">$263.75</td></tr>
 <tr><td class="num">$500</td><td class="num">$100.00</td><td class="num">$400.00</td><td class="num">$527.50</td></tr>
 <tr><td class="num">$1,000</td><td class="num">$200.00</td><td class="num">$800.00</td><td class="num">$1,055.00</td></tr>
@@ -121,11 +121,11 @@ TOOLS.append({
 <li><strong>Watch the conversion.</strong> On a $1,000 withdrawal to PKR, a 2% spread costs about $20. Compare routes with the <a href="/payoneer-to-pkr-calculator/">Payoneer to PKR calculator</a>.</li>
 </ul>''',
     "faq": [
-        ("How much does Fiverr take from a $5 gig?", "Fiverr keeps $1 (20%) and you earn $4. The buyer pays $7.78: the $5 price, a 5.5% service fee of $0.28 and the $2.50 small order fee."),
+        ("How much does Fiverr take from a $5 gig?", "Fiverr keeps $1 (20%) and you earn $4. The buyer pays $8.78: the $5 price, a 5.5% service fee of $0.28 and the $3.50 small order fee."),
         ("Does Fiverr take 20% of tips?", "Yes. Tips are treated as part of your earnings, so the 20% seller fee applies to them too. A $10 tip adds $8 to your balance."),
         ("Is the Fiverr fee lower for Level 2 or Top Rated sellers?", "No. The 20% seller fee is the same for every level. Higher levels mainly get faster clearing (7 days instead of 14), more gig slots and other perks."),
         ("What is the cheapest way to withdraw from Fiverr?", "In Pakistan and many other countries, Fiverr pays out only through Payoneer, at a flat $3 per withdrawal. Because the fee is flat, withdrawing larger amounts less often is cheapest. The bigger cost is usually the currency conversion when Payoneer sends rupees to your bank, so compare that rate too."),
-        ("How much does a buyer pay on Fiverr?", "The gig price plus a 5.5% service fee, plus $2.50 on orders under $50. A $100 gig costs $105.50 at checkout."),
+        ("How much does a buyer pay on Fiverr?", "The gig price plus a 5.5% service fee, plus a $3.50 small order fee on orders under $200. A $100 gig costs $109.00 at checkout; a $250 gig costs $263.75."),
         ("How do I see my Fiverr earnings in Pakistani rupees?", "Choose PKR under “Also show take-home in”. The calculator converts your take-home at the live mid-market rate and subtracts the conversion spread you set (2% by default)."),
     ],
 })
