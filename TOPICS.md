@@ -42,10 +42,15 @@ Posts are written ahead of time with a future `date`. The daily GitHub Action
 - [x] Buyer Requests, Briefs and Mira (Fiverr matching) — 2026-12-27 — fiverr-briefs-and-mira
 - [x] Freelancer taxes compared: Pakistan, US, UK — 2026-12-30 — freelancer-taxes-pakistan-us-uk
 
-## Ideas for the next batch (start dating from 2027-01-02)
+## Scheduled (written 2026-12-21, weekly on Wednesdays)
+- [x] Payoneer dollar rate vs open market rate in Pakistan — 2027-01-06 — payoneer-dollar-rate-vs-open-market-pakistan
+- [x] Upwork withdrawal options from Pakistan and their fees — 2027-01-13 — upwork-withdrawal-options-pakistan-fees
+- [x] Fiverr clearance period and early payout explained — 2027-01-20 — fiverr-clearance-period-early-payout
+- [x] Freelancer foreign-currency (FCY) accounts and dollar debit cards in Pakistan — 2027-01-27 — freelancer-fcy-accounts-dollar-cards-pakistan
+
+## Ideas for the next batch
 - [ ] Profit margin for agencies that outsource work (tools: profit-margin-calculator, project-quote-calculator)
-- [ ] Payoneer dollar rate vs open market rate in Pakistan (tools: payoneer-to-pkr-calculator, freelancer-currency-converter)
-- [ ] Fiverr clearance period and early payout explained (tools: fiverr-fee-calculator)
-- [ ] Freelancer foreign-currency (FCY) accounts and dollar debit cards in Pakistan (tools: wise-vs-payoneer-vs-bank)
-- [ ] Upwork withdrawal options from Pakistan and their fees (tools: upwork-fee-calculator, payoneer-to-pkr-calculator)
 - [ ] Writing a freelance contract: the clauses that matter (tools: freelance-contract-generator)
+- [ ] Upwork client fee change January 2027 explained for freelancers (tools: upwork-fee-calculator)
+- [ ] How much does Fiverr take from a $100 order (tools: fiverr-fee-calculator)
+- [ ] Payoneer vs Wise for receiving USD (tools: wise-vs-payoneer-vs-bank)

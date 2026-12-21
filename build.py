@@ -11,9 +11,10 @@ BRAND = "TakehomeKit"
 EMAIL = "hello@takehomekit.online"        # <-- your contact email
 GA_ID = "G-51743TY2ER"                   # <-- Google Analytics 4 Measurement ID ("" to disable)
 OUT = os.environ.get("SITE_OUT", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "takehome"))
-TODAY = "2026-12-10"
+TODAY = "2026-12-21"
+TOOL_BASE_DATE = "2026-12-10"  # lastmod for tools not changed since; per-tool "updated" overrides
 UPDATED_HUMAN = "December 2026"
-VERSION = "20261210a"
+VERSION = "20261221a"
 AUTHOR_NAME = "Shoaib Ahmad"
 AUTHOR_URL = "/about/#author"
 AUTHOR_LD = {"@type": "Person", "name": "Shoaib Ahmad", "url": "https://takehomekit.online/about/#author",
@@ -119,7 +120,7 @@ def ga_tag():
             f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA_ID}');</script>")
 
 
-def page(path, title, desc, body, schema=None, scripts=(), active="", noindex=False, og_type="website", og_image="/assets/img/og.png", preload=""):
+def page(path, title, desc, body, schema=None, scripts=(), active="", noindex=False, og_type="website", og_image="/assets/img/og.png", preload="", published="", modified=""):
     canon = url(path)
     ld = "".join('<script type="application/ld+json">' + json.dumps(s, ensure_ascii=False, separators=(",", ":")) + '</script>\n' for s in (schema or []))
     js = "".join(f'<script src="{s}?v={VERSION}" defer></script>' for s in ("/assets/js/core.js",) + tuple(scripts))
@@ -136,6 +137,7 @@ def page(path, title, desc, body, schema=None, scripts=(), active="", noindex=Fa
 <meta name="theme-color" content="#0a0918">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="{og_type}">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="{BRAND}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -147,6 +149,7 @@ def page(path, title, desc, body, schema=None, scripts=(), active="", noindex=Fa
 <meta name="twitter:title" content="{e(title)}">
 <meta name="twitter:description" content="{e(desc)}">
 <meta name="twitter:image" content="{SITE}{og_image}">
+{('<meta property="article:published_time" content="' + published + '">\n<meta property="article:modified_time" content="' + (modified or published) + '">\n<meta property="article:author" content="' + AUTHOR_NAME + '">') if published else ""}
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
@@ -202,7 +205,7 @@ def tcard(t):
 
 
 def guides_box(slug):
-    ps = [p for p in POSTS if slug in p["tools"]][:2]
+    ps = [p for p in POSTS if slug in p["tools"]][:3]
     if not ps:
         return ""
     lis = "".join(f'<li><a href="/blog/{p["slug"]}/"><span class="mi">{I[p["icon"]]}</span>{e(p["h1"][0].upper() + p["h1"][1:])}</a></li>' for p in ps)
@@ -217,6 +220,13 @@ def post_card(p, big=False):
             f'<span class="pbody"><span class="pmeta">{human_date(p["date"])} · {read_time(p)} min read</span><h3>{e(p["h1"][0].upper() + p["h1"][1:])}</h3><p>{e(p["desc"])}</p>'
             f'<span class="go">Read guide {ARROW}</span></span></a></li>')
 
+
+def related_guides_section(slug):
+    ps = [p for p in POSTS if slug in p["tools"]][:3]
+    if not ps:
+        return ""
+    return (f'<section class="more-posts reveal" aria-labelledby="guides-h"><h2 id="guides-h">Guides that use this tool</h2>'
+            f'<ul class="post-grid">{"".join(post_card(p) for p in ps)}</ul></section>')
 
 def build_blog_index():
     path = "/blog/"
@@ -247,7 +257,9 @@ def build_post(p):
     bc = [("Home", "/"), ("Blog", "/blog/"), (p["cat"], "/blog/"), (p["h1"], path)]
     bc_short = [("Home", "/"), ("Blog", "/blog/"), (p["h1"][0].upper() + p["h1"][1:], path)]
     tools = "".join(f'<li><a href="/{s}/"><span class="mi">{BY_SLUG[s]["icon"]}</span>{e(BY_SLUG[s]["short"])}</a></li>' for s in p["tools"] if s in BY_SLUG)
-    more = [q for q in POSTS if q["slug"] != p["slug"]][:3]
+    scored = sorted((q for q in POSTS if q["slug"] != p["slug"]),
+                    key=lambda q: (len(set(q["tools"]) & set(p["tools"])) * 2 + (1 if q["cat"] == p["cat"] else 0), q["date"]), reverse=True)
+    more = scored[:3]
     faq = faq_html(p["faq"]) if p.get("faq") else ""
     hero = (f'<figure class="post-cover hero-in"><img src="{p["image"]}.webp" alt="{e(p["alt"])}" width="1600" height="900" fetchpriority="high" decoding="async"></figure>'
             if p.get("image") else "")
@@ -284,7 +296,7 @@ def build_post(p):
         schema.append(faq_ld(p["faq"]))
     og = p["image"] + "-og.jpg" if p.get("image") else "/assets/img/og.png"
     pre = f'<link rel="preload" as="image" href="{p["image"]}.webp" fetchpriority="high">\n' if p.get("image") else ""
-    return page(path, p["title"], p["desc"], body, schema, active="/blog/", og_type="article", og_image=og, preload=pre)
+    return page(path, p["title"], p["desc"], body, schema, active="/blog/", og_type="article", og_image=og, preload=pre, published=p["date"], modified=p.get("updated", p["date"]))
 
 
 def build_tool(t):
@@ -317,13 +329,14 @@ def build_tool(t):
 <div class="aside-cta"><h2>21 free tools</h2><p>Fees, payouts, pricing, invoices and tax — all in one place.</p><a class="btn btn-small" href="/#tools">Browse all tools</a></div>
 </div></aside>
 </div>
+{related_guides_section(t["slug"])}
 </div>'''
     schema = [
         {"@context": "https://schema.org", "@type": "WebApplication", "name": t["h1"], "url": url(path),
          "description": t["desc"], "applicationCategory": t.get("appcat", "FinanceApplication"), "operatingSystem": "Any",
          "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True,
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-         "dateModified": TODAY, "author": AUTHOR_LD, "publisher": {"@type": "Organization", "name": BRAND, "url": SITE}},
+         "dateModified": t.get("updated", TOOL_BASE_DATE), "author": AUTHOR_LD, "publisher": {"@type": "Organization", "name": BRAND, "url": SITE}},
         breadcrumb_ld(bc), faq_ld(t["faq"]),
     ]
     scripts = []
@@ -381,6 +394,12 @@ def build_home():
 <a class="btn" href="/fiverr-fee-calculator/">Open the full Fiverr calculator {ARROW}</a>
 </div>
 {demo}
+</section>
+
+<section class="cats reveal" aria-labelledby="start-h">
+<h2 id="start-h">Start with the tools freelancers open most</h2>
+<p class="lede">The six that answer the questions every freelancer asks before accepting, pricing or withdrawing.</p>
+<ul class="tool-grid">{"".join(tcard(BY_SLUG[s]) for s in ("fiverr-fee-calculator", "upwork-fee-calculator", "payoneer-to-pkr-calculator", "invoice-generator", "hourly-rate-calculator", "pakistan-freelancer-tax-calculator") if s in BY_SLUG)}</ul>
 </section>
 
 <section class="cats" id="tools" aria-labelledby="tools-h">
@@ -450,8 +469,9 @@ def main():
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     post_dates = {f'/blog/{q["slug"]}/': q.get("updated", q["date"]) for q in POSTS}
     newest = max([TODAY] + list(post_dates.values()))
+    tool_dates = {f'/{t["slug"]}/': t.get("updated", TOOL_BASE_DATE) for t in TOOLS}
     for u, p in urls:
-        lm = post_dates.get(u, newest if u in ("/", "/blog/") else TODAY)
+        lm = post_dates.get(u, tool_dates.get(u, TODAY if u == "/" else newest if u == "/blog/" else TOOL_BASE_DATE))
         sm += f'  <url><loc>{url(u)}</loc><lastmod>{lm}</lastmod><priority>{p}</priority></url>\n'
     write("sitemap.xml", sm + "</urlset>\n")
     write("CNAME", SITE.split("//", 1)[1] + "\n")   # GitHub Pages custom domain

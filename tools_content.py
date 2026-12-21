@@ -60,7 +60,7 @@ TOOLS = []
 
 # ---------------------------------------------------------------- Fiverr
 TOOLS.append({
-    "slug": "fiverr-fee-calculator", "popular": True, "js": "fiverr", "cat": "fees", "icon": I["receipt"],
+    "slug": "fiverr-fee-calculator", "updated": "2026-12-21", "popular": True, "js": "fiverr", "cat": "fees", "icon": I["receipt"],
     "short": "Fiverr fee calculator", "blurb": "Seller take-home after the 20% fee, or the buyer's checkout total.",
     "title": "Fiverr Fee Calculator 2026 — Seller Earnings & Buyer Fees",
     "desc": "Free Fiverr fee calculator. See what you earn after Fiverr's 20% fee, how the withdrawal fee really works, or what a buyer pays with the 5.5% service fee. Shows PKR, INR and 20+ currencies.",
@@ -132,7 +132,7 @@ TOOLS.append({
 
 # ---------------------------------------------------------------- Upwork
 TOOLS.append({
-    "slug": "upwork-fee-calculator", "js": "upwork", "cat": "fees", "icon": I["brief"],
+    "slug": "upwork-fee-calculator", "updated": "2026-12-21", "js": "upwork", "cat": "fees", "icon": I["brief"],
     "short": "Upwork fee calculator", "blurb": "Variable 0–15% service fee, Connects and withdrawal costs.",
     "title": "Upwork Fee Calculator 2026 — Variable 0–15% Freelancer Fee",
     "desc": "Calculate your Upwork earnings under the 2026 variable service fee (0–15%). Includes Connects, withdrawal fees and conversion to PKR, INR, PHP and more. Free, no sign-up.",
@@ -177,6 +177,18 @@ TOOLS.append({
 <h2>Upwork vs Fiverr on the same job</h2>
 <p>On a $500 job, Fiverr's flat 20% leaves you $400, while Upwork at 10% leaves $450. But Upwork's Connects add up if you send many proposals: 16 Connects per proposal across 10 proposals is $24 for one win. Use the <a href="/fiverr-fee-calculator/">Fiverr fee calculator</a> side by side to compare your real numbers.</p>
 
+<h2>What your client pays: the Client Marketplace Fee</h2>
+<p>Your client pays a separate <strong>Client Marketplace Fee</strong> on top of every payment to you. It never comes out of your earnings, but it decides what a contract really costs the client — worth knowing when you quote. On Upwork's free Basic plan, most clients currently pay <strong>5%</strong> when paying by card or PayPal; depending on the client's location a <strong>7.99%</strong> rate may apply instead, and eligible clients paying from a U.S. bank account (ACH) pay a reduced <strong>3%</strong>. The fee is not refundable, even if a payment is reversed.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Client pays by (Basic plan)</th><th class="num">Fee now</th><th class="num">Client total on $500</th><th class="num">Fee on new contracts from 14 Jan 2027</th><th class="num">Client total then</th></tr></thead>
+<tbody>
+<tr><td>Card or PayPal (most clients)</td><td class="num">5%</td><td class="num">$525.00</td><td class="num">7%</td><td class="num">$535.00</td></tr>
+<tr><td>U.S. bank account, ACH (eligible clients)</td><td class="num">3%</td><td class="num">$515.00</td><td class="num">5%</td><td class="num">$525.00</td></tr>
+<tr><td>Some locations (location-based rate)</td><td class="num">7.99%</td><td class="num">$539.95</td><td class="num">Shown before checkout</td><td class="num">—</td></tr>
+</tbody></table></div>
+<p><strong>Changing on 14 January 2027:</strong> Upwork has announced that the Client Marketplace Fee for <em>new</em> contracts on the Basic plan rises to <strong>7%</strong> for card and other payment methods and <strong>5%</strong> for ACH bank payments. Existing contracts, and any started before 14 January 2027, keep their current fee. Your own freelancer service fee (0–15%) is not part of this change. Clients on the Business Plus plan pay a higher marketplace fee. Upwork always shows the client their exact fee before they start a contract.</p>
+<p class="formula">Client total = payment × (1 + Client Marketplace Fee %)</p>
+
 <h2>Ways to lower your Upwork costs</h2>
 <ul>
 <li><strong>Check the fee before you bid.</strong> If two similar jobs show 8% and 15%, the first pays you $35 more on every $500.</li>
@@ -189,6 +201,8 @@ TOOLS.append({
         ("Why is my Upwork fee different on each job?", "Upwork prices the fee per contract based on things like the category, market demand and your relationship with the client. Two jobs on the same day can show different rates."),
         ("Does the Upwork fee apply to bonuses?", "Yes. The service fee applies to all payments you receive from the client on that contract, including bonuses."),
         ("How much do Upwork Connects cost?", "Connects cost $0.15 each. Proposals usually need several Connects, and boosted proposals need more, so track them as a business expense."),
+        ("What fee does my client pay on Upwork?", "On the free Basic plan most clients pay a 5% Client Marketplace Fee by card or PayPal (7.99% may apply depending on location), or 3% with an eligible U.S. bank account (ACH). It is added on top of your payment and never comes out of your earnings."),
+        ("Is Upwork raising client fees in January 2027?", "Yes. From 14 January 2027, new contracts on the Basic plan carry a Client Marketplace Fee of 7% for card and other payment methods and 5% for ACH bank payments. Existing contracts and any started before that date keep their current fee. Your freelancer service fee does not change."),
         ("Is the old 20% / 10% / 5% Upwork fee still used?", "No. The tiered fee based on lifetime billings with a client was replaced by the variable 0–15% fee in May 2025."),
     ],
 })
